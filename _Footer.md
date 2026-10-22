@@ -1,0 +1,1 @@
+Copia de [`docs/wiki/`](https://github.com/ddsr1809/lefthub/tree/master/docs/wiki) en `master` @ `9171fe4`. No la edites aquí: los cambios se hacen en el repositorio y se publican con `scripts/publicar-wiki.sh`.
